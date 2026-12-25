@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gopinath-tenderkit"
+version = "0.1.0"
+description = "Normalize and filter Indian procurement notices from local CSV and JSON exports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+keywords = ["procurement", "tenders", "india", "civic-tech", "data-normalization"]
+
+[project.scripts]
+tenderkit = "tenderkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tenderkit*"]

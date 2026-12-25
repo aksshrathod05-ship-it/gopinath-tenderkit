@@ -1,0 +1,5 @@
+tender_id,title,source_url,issuer,work_district,issuer_district,amount,deadline
+DEMO-001,Street light maintenance,https://example.org/tenders/demo-001,Example agency,Kheda,Ahmedabad,"₹1,25,000",2027-01-15
+DEMO-002,Road repairs,https://example.org/tenders/demo-002,Example agency,Botad,Bhavnagar,2.5 crore,20/01/2027
+DEMO-003,Water pump maintenance,https://example.org/tenders/demo-003,Example agency,Kheda,Ahmedabad,undisclosed,2027-01-22
+DEMO-004,Drainage cleaning,https://example.org/tenders/demo-004,Example agency,Kheda,Kheda,5 lakh,2026-12-01
